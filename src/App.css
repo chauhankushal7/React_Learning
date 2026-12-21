@@ -1,38 +1,74 @@
-.App {
-  text-align: center;
+*{
+  background-color: blueviolet;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+import https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css
+h1{
+  background-color: black;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+#header {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+div li {
+  list-style: none;
+}
+div a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: red;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+#main{
+  height: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#main #google {
+  font-size: 5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+#main #input {
+  padding: 15px;
+  width: 55%;
+  border: none;
+  border-radius: 10px;
+  background-color: white;
+}
+
+#main #search {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+#main #search button {
+  background-color: white;
+  color: black;
+  padding: 15px;
+  width: 100px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  
 }
